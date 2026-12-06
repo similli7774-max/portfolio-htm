@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Prénom Nom</title>
+</head>
+<body>
+
+  <!-- 1. TITRE ET SOUS-TITRE -->
+  <header>
+    <h1>Portfolio de Prénom Nom</h1>
+    <h2>Étudiant en développement web : compétences, projets et contact</h2>
+    <nav>
+      <!-- Lien interne vers le formulaire -->
+      <a href="#contact">Me contacter</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- 2. INTRODUCTION -->
+  <section id="introduction">
+    <h2>Introduction</h2>
+
+    <img src="c:\Users\Hp Laptop\Downloads\images.png" alt="Photo de profil" width="150" height="150">
+
+    <p>
+      Bonjour, je m'appelle Prénom Nom, j'ai 20 ans et je suis étudiant en
+      développement web à Marrakech. Je m'intéresse à la création de sites
+      web, au design d'interfaces et aux nouvelles technologies.
+    </p>
+
+    <p>
+      <strong>Je recherche un stage de développement web pour l'été prochain.</strong>
+      J'aime apprendre en <em>réalisant des projets concrets</em> et
+      travailler en équipe.
+    </p>
+
+    <blockquote>
+      « Le seul moyen de faire du bon travail est d'aimer ce que l'on fait. »
+      <br>
+      <cite>Steve Jobs</cite>
+    </blockquote>
+
+    <p>
+      Retrouvez mon travail sur
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">mon profil GitHub</a>
+      ou sur
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- 3. TABLEAU DES COMPÉTENCES -->
+  <section id="competences">
+    <h2>Mes compétences</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+      <caption>Compétences techniques</caption>
+      <thead>
+        <tr>
+          <th>Compétence</th>
+          <th>Niveau</th>
+          <th>Remarque</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML5</td>
+          <td>Avancé</td>
+          <td>Structure sémantique, tableaux, formulaires</td>
+        </tr>
+        <tr>
+          <td>CSS3</td>
+          <td>Intermédiaire</td>
+          <td>Mise en page, Flexbox, responsive design</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Débutant</td>
+          <td>Manipulation du DOM, événements</td>
+        </tr>
+        <tr>
+          <td>WordPress</td>
+          <td>Intermédiaire</td>
+          <td>Thèmes, extensions, Elementor</td>
+        </tr>
+        <tr>
+          <td>PHP / MySQL</td>
+          <td>Débutant</td>
+          <td>Notions de base, requêtes simples</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr>
+
+  <!-- 4. PROJETS RÉALISÉS (listes imbriquées) -->
+  <section id="projets">
+    <h2>Projets réalisés</h2>
+
+    <img src="projet.jpg" alt="Capture d'écran d'un projet" width="300">
+
+    <ul>
+      <li>
+        <strong>Site de l'association étudiante</strong>
+        <ul>
+          <li>Technologies utilisées :
+            <ul>
+              <li>WordPress</li>
+              <li>Astra</li>
+              <li>Elementor</li>
+            </ul>
+          </li>
+          <li>Objectif : présenter les activités et publier les événements.</li>
+          <li>Résultat : plus de 200 visiteurs dès le premier mois.</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Page de présentation personnelle</strong>
+        <ul>
+          <li>Technologies utilisées :
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </li>
+          <li>Objectif : mettre en pratique les balises HTML avancées.</li>
+          <li>Résultat : page structurée, accessible et responsive.</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Application de gestion de tâches</strong>
+        <ul>
+          <li>Technologies utilisées :
+            <ul>
+              <li>HTML</li>
+              <li>JavaScript</li>
+            </ul>
+          </li>
+          <li>Objectif : ajouter, modifier et supprimer des tâches.</li>
+          <li>Résultat : application fonctionnelle sans rechargement de page.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- 5. FORMULAIRE DE CONTACT -->
+  <section id="contact">
+    <h2>Me contacter</h2>
+
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Vos coordonnées</legend>
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required>
+        <br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Votre demande</legend>
+
+        <label for="sujet">Sujet :</label>
+        <select id="sujet" name="sujet" required>
+          <option value="">-- Choisir un sujet --</option>
+          <option value="projet">Proposition de projet</option>
+          <option value="info">Demande d'informations</option>
+          <option value="stage">Offre de stage</option>
+          <option value="autre">Autre</option>
+        </select>
+        <br><br>
+
+        Type de demande :<br>
+        <input type="checkbox" id="urgent" name="type[]" value="urgent">
+        <label for="urgent">Besoin urgent</label>
+
+        <input type="checkbox" id="discussion" name="type[]" value="discussion">
+        <label for="discussion">Discussion générale</label>
+
+        <input type="checkbox" id="devis" name="type[]" value="devis">
+        <label for="devis">Demande de devis</label>
+        <br><br>
+
+        Mode de contact préféré :<br>
+        <input type="radio" id="mode-email" name="mode" value="email" checked>
+        <label for="mode-email">Email</label>
+
+        <input type="radio" id="mode-tel" name="mode" value="telephone">
+        <label for="mode-tel">Téléphone</label>
+
+        <input type="radio" id="mode-msg" name="mode" value="messagerie">
+        <label for="mode-msg">Messagerie</label>
+        <br><br>
+
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message" rows="6" cols="50"
+                  placeholder="Écrivez votre message ici..." required></textarea>
+      </fieldset>
+
+      <br>
+
+      <input type="submit" value="Envoyer">
+      <input type="reset" value="Effacer">
+
+    </form>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Prénom Nom. Tous droits réservés.</p>
+    <p><a href="#">Retour en haut de la page</a></p>
+  </footer>
+
+</body>
+</html>
